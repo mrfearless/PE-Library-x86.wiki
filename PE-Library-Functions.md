@@ -1,6 +1,7 @@
 # PE Functions
 
 <details><summary markdown="span"><b>PE_OpenFile</b></summary>
+
 *Description*: Opens a PE file (exe/dll/ocx/cpl etc), mapping it into memory for processing. 
 
 *Notes*: Calls PE_Analyze to process the PE file. Use PE_CloseFile when finished 
@@ -11,6 +12,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_CloseFile</b></summary>
+
 *Description*: Closes a PE file previously opened with `PE_OpenFile` 
 
 *Notes*: 
@@ -21,6 +23,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_Analyze</b></summary>
+
 *Description*: Process a memory mapped PE file 
 
 *Notes*: Can be used directly on memory region where PE is already loaded/mapped. PE_Analyze is also called by PE_OpenFile. Use PE_Finish when finished with PE file if using PE_Analyze directly. 
@@ -31,6 +34,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_Finish</b></summary>
+
 *Description*: Frees up hPE if PE was processed from memory directly with a call to PE_Analyze. 
 
 *Notes*: If PE was opened as a file via PE_OpenFile, then PE_CloseFile should be used instead of this function. 
@@ -41,6 +45,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_GetError</b></summary>
+
 *Description*: Returns error information from PE library functions that failed.
 
 *Notes*: 
@@ -53,6 +58,7 @@
 # Header Pointer Functions:
 
 <details><summary markdown="span"><b>PE_HeaderDOS</b></summary>
+
 *Description*: Returns a pointer to a IMAGE_DOS_HEADER structure of a PE file.
 
 *Notes*: 
@@ -63,6 +69,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_HeaderNT</b></summary>
+
 *Description*: Returns a pointer to a IMAGE_NT_HEADERS structure of a PE file.
 
 *Notes*: 
@@ -73,6 +80,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_HeaderFile</b></summary>
+
 *Description*: Returns a pointer to a IMAGE_FILE_HEADER structure of a PE file.
 
 *Notes*: 
@@ -82,6 +90,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_HeaderOptional</b></summary>
+
 *Description*: Returns a pointer to a IMAGE_OPTIONAL_HEADER (32/64) structure of a PE file.
 
 *Notes*: 
@@ -92,6 +101,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_HeaderSections</b></summary>
+
 *Description*: Returns a pointer to an array of IMAGE_SECTION_HEADER structures of a PE file.
 
 *Notes*: 
@@ -102,6 +112,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_HeaderRich</b></summary>
+
 *Description*: Returns a pointer to a rich signature of a PE file.
 
 *Notes: http://bytepointer.com/articles/the_microsoft_rich_header.htm 
@@ -114,6 +125,7 @@
 # Section Functions:
 
 <details><summary markdown="span"><b>PE_SectionHeaderCount</b></summary>
+
 *Description*: 
 
 *Notes*:
@@ -124,6 +136,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_SectionsHeaders</b></summary>
+
 *Description*: 
 
 *Notes*: 
@@ -134,6 +147,7 @@
 </details> 
 
 <details><summary markdown="span"><b>PE_SectionHeaderByIndex</b></summary>
+
 *Description*: 
 
 *Notes*:
@@ -144,6 +158,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_SectionHeaderByName</b></summary>
+
 *Description*: 
 
 *Notes*:
@@ -154,6 +169,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_SectionHeaderByType</b></summary>
+
 *Description*: 
 
 *Notes*:
@@ -164,6 +180,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_SectionHeaderByAddr</b></summary>
+
 *Description*: 
 
 *Notes*:
@@ -174,6 +191,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_SectionName</b></summary>
+
 *Description*: 
 
 *Notes*:
@@ -184,6 +202,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_SectionAdd</b></summary>
+
 *Description*:
 
 *Notes*:
@@ -194,6 +213,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_SectionDelete</b></summary>
+
 *Description*:
 
 *Notes*:
@@ -204,6 +224,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_SectionInsert</b></summary>
+
 *Description*:
 
 *Notes*:
@@ -214,6 +235,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_SectionMove</b></summary>
+
 *Description*: 
 
 *Notes*:
@@ -226,6 +248,7 @@
 # Import Functions
 
 <details><summary markdown="span"><b>PE_ImportDirectoryTable</b></summary>
+
 *Description*: 
 
 *Notes*:
@@ -236,6 +259,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_ImportLookupTable</b></summary>
+
 *Description*: 
 
 *Notes*:
@@ -246,6 +270,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_ImportHintNameTable</b></summary>
+
 *Description*: 
 
 *Notes*: 
@@ -256,6 +281,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_ImportAddressTable</b></summary>
+
 *Description*: 
 
 *Notes*:
@@ -266,6 +292,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_ImportDirectoryEntryCount</b></summary>
+
 *Description*: 
 
 *Notes*: 
@@ -276,6 +303,7 @@
 </details>
 
 <details><summary markdown="span"><b>PE_ImportDirectoryEntryDLL</b></summary>
+
 *Description*: 
 
 *Notes*: 
